@@ -1,0 +1,64 @@
+
+/* 1. Basic page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    color: #1e293b;
+    text-align: center;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+/* 2. Main heading */
+h1 {
+    color: #4f46e5;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* 3. Paragraphs */
+p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* 4. Section headings */
+h2 {
+    color: #334155;
+    margin-top: 35px;
+}
+
+/* 5. Buttons */
+button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin: 8px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* 6. Button hover effect */
+button:hover {
+    background: #3730a3;
+}
+
+/* 7. Topic input box */
+input {
+    padding: 14px;
+    width: 280px;
+    max-width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+
+}
